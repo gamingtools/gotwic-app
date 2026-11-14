@@ -8,12 +8,12 @@
 	"theme_color": "#12151a",
 	"icons": [
 		{
-			"src": "https://gtcdn.info/gt/favicon-32x32.png",
+			"src": "https://cdn-hosted.gaming.tools/gt/favicon-32x32.png",
 			"sizes": "32x32",
 			"type": "image/png"
 		},
 		{
-			"src": "https://gtcdn.info/gt/apple-touch-icon.png",
+			"src": "https://cdn-hosted.gaming.tools/gt/apple-touch-icon.png",
 			"sizes": "180x180",
 			"type": "image/png"
 		}

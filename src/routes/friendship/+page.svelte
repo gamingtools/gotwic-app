@@ -24,7 +24,7 @@
 	<!-- Schema.org -->
 	<meta itemprop="name" content="GoTWiC - Friendship Calculator - Game of Thrones Winter is Coming" />
 	<meta itemprop="description" content="Optimize gift distribution to commanders in Game of Thrones: Winter is Coming" />
-	<meta itemprop="image" content="https://gtcdn.info/gt/logo.png" />
+	<meta itemprop="image" content="https://cdn-hosted.gaming.tools/gt/logo.png" />
 
 	<!-- Open Graph -->
 	<meta property="og:site_name" content="gaming.tools" />
@@ -33,14 +33,14 @@
 	<meta property="og:description" content="Optimize gift distribution to commanders in Game of Thrones: Winter is Coming" />
 	<meta property="og:url" content="https://gaming.tools/gotwic/friendship" />
 	<meta property="og:locale" content="en" />
-	<meta property="og:image" content="https://gtcdn.info/gt/logo.png" />
+	<meta property="og:image" content="https://cdn-hosted.gaming.tools/gt/logo.png" />
 
 	<!-- Twitter -->
 	<meta name="twitter:card" content="summary" />
 	<meta name="twitter:site" content="@gamingtoolsx" />
 	<meta name="twitter:title" content="GoTWiC - Friendship Calculator - Game of Thrones Winter is Coming" />
 	<meta name="twitter:description" content="Optimize gift distribution to commanders in Game of Thrones: Winter is Coming" />
-	<meta name="twitter:image" content="https://gtcdn.info/gt/logo.png" />
+	<meta name="twitter:image" content="https://cdn-hosted.gaming.tools/gt/logo.png" />
 	<meta name="twitter:creator" content="@gamingtoolsx" />
 	<meta name="twitter:domain" content="gaming.tools" />
 	<meta name="twitter:url" content="https://gaming.tools/gotwic/friendship" />
